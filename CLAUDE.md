@@ -5,7 +5,7 @@ experiments is a Machina app, generated from the
 
 ## Quick orientation
 
-- **Stack**: Rails edge, Ruby 4.0.1, SQLite (dev/test) + PostgreSQL (production),
+- **Stack**: Rails edge, Ruby 4.0.3, SQLite (dev/test) + PostgreSQL (production),
   Hotwire, Tailwind, Importmap, machina-auth.
 - **Port**: `3042` in development.
 - **Auth**: SSO via `machina-auth` (points at the identity service in
@@ -17,7 +17,7 @@ experiments is a Machina app, generated from the
 ## Running locally
 
 ```bash
-mise install      # ruby 4.0.1
+mise install      # ruby 4.0.3
 bin/setup         # bundle + db:prepare
 bin/dev           # foreman fleet from Procfile.dev (web + css + worker)
 ```

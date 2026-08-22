@@ -9,6 +9,7 @@ class ApplicationController < ActionController::Base
   stale_when_importmap_changes
 
   before_action :authenticate!
+  include DevelopmentAuthentication if DevelopmentAuthentication.enabled?
 
   helper_method :current_user
 
@@ -20,5 +21,11 @@ class ApplicationController < ActionController::Base
 
   def render_not_found
     head :not_found
+  end
+  private
+
+  def available_chat_models
+    RubyLLM.models.chat_models.all
+           .sort_by { |model| [ model.provider.to_s, model.name.to_s ] }
   end
 end

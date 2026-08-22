@@ -1,4 +1,12 @@
 Rails.application.routes.draw do
+  resources :chats do
+    resources :messages, only: [ :create ]
+  end
+  resources :models, only: [ :index, :show ] do
+    collection do
+      post :refresh
+    end
+  end
   # Authentication (machina-auth). The engine serves GET /machina/callback,
   # which verifies the login state nonce and sets the session cookie.
   get "login",     to: "auth#login", as: :login

@@ -6,7 +6,7 @@
 # And run with:
 #   docker run -d -p 3042:3042 -e RAILS_MASTER_KEY=<value> --name experiments experiments
 
-ARG RUBY_VERSION=4.0.1
+ARG RUBY_VERSION=4.0.3
 FROM docker.io/library/ruby:$RUBY_VERSION-slim AS base
 
 # Rails app lives here
