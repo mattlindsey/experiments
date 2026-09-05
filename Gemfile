@@ -76,7 +76,7 @@ gem "bootsnap", require: false
 gem "thruster", require: false
 
 # Image variants (Active Storage)
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.1"
 
 # S3 adapter (production)
 gem "aws-sdk-s3", require: false
